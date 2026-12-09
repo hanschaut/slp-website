@@ -16,7 +16,7 @@
     <div class="max-w-4xl mx-auto px-6 py-24">
         <h1 class="text-4xl md:text-5xl tracking-tighter mb-12 break-words hyphens-auto">Datenschutzerklärung</h1>
         
-        <p class="text-zinc-400 mb-12">Stand: Oktober 2026</p>
+        <p class="text-zinc-400 mb-12">Stand: Dezember 2026</p>
 
         <section class="prose prose-invert max-w-none space-y-12 text-zinc-300">
             
@@ -68,34 +68,39 @@
             </p>
 
             <div id="kontaktformular" class="space-y-6">
-                <h2 class="text-3xl text-white">4. Kontaktformular und Formspree</h2>
+                <h2 class="text-3xl text-white">4. Kontaktformular</h2>
                 <p>
-                    Für mein Kontaktformular nutze ich Formspree, einen Dienst der Formspree, Inc. in den USA.
-                    Beim Absenden werden Ihr Name, Ihre E-Mail-Adresse und Ihre Nachricht an Formspree übermittelt.
-                    Der Dienst verarbeitet die Anfrage und leitet sie per E-Mail an mich weiter.
-                    Das Nachrichtenarchiv ist aktiviert: Ihre Anfrage wird zusätzlich bei Formspree gespeichert.
+                    Für mein Kontaktformular betreibe ich einen eigenen Server (Workflow-Software n8n) in Deutschland.
+                    Beim Absenden werden Ihr Name, Ihre E-Mail-Adresse und Ihre Nachricht an diesen Server übermittelt.
+                    Dort wird die Anfrage geprüft und per E-Mail an mich weitergeleitet.
+                    Ein externer Formulardienst wird dafür nicht eingesetzt.
                 </p>
                 <p>
-                    Formspree kann außerdem technische Daten wie IP-Adresse, Browserinformationen und
-                    Zugriffszeit verarbeiten. Zur Spam-Abwehr ist der Formshield-Filter aktiviert;
-                    CAPTCHA ist derzeit deaktiviert.
+                    <strong>Übertragung über Cloudflare:</strong>
+                    Damit mein Server aus dem Internet erreichbar ist, läuft die Übertragung über einen Cloudflare Tunnel
+                    (Cloudflare, Inc., USA, siehe Abschnitt 3). Cloudflare leitet die verschlüsselten Daten an meinen Server
+                    weiter und verarbeitet dabei technische Verbindungsdaten wie die IP-Adresse. Die Daten können dabei auch
+                    außerhalb der Europäischen Union verarbeitet werden; Cloudflare stützt sich dafür auf die in Abschnitt 3 genannten Garantien.
                 </p>
                 <p>
-                    <strong>Verarbeitung in den USA und Speicherdauer:</strong>
-                    Formspree betreibt seine Infrastruktur in den USA. Ihre Angaben werden daher auch außerhalb
-                    der Europäischen Union verarbeitet. Eine feste Frist für die vollständige Löschung Ihrer
-                    Formulardaten bei Formspree ist für die hier verwendete Konfiguration nicht bestätigt.
-                    Die im Gratis-Tarif genannte Archivansicht von 30 Tagen ist keine Zusage,
-                    dass die Daten nach 30 Tagen vollständig gelöscht werden.
+                    <strong>Speicherung auf meinem Server:</strong>
+                    Mein Server protokolliert jeden Formularaufruf kurzzeitig, einschließlich Ihrer Angaben und technischer Verbindungsdaten wie der IP-Adresse.
+                    Diese Protokolle werden nach spätestens sieben Tagen automatisch gelöscht.
+                    Zur Spam-Abwehr gibt es ein verstecktes Formularfeld; Anfragen, bei denen es ausgefüllt wurde, werden verworfen.
                 </p>
                 <p>
-                    Formspree gibt an, als Auftragsverarbeiter Standardvertragsklauseln der Europäischen Kommission
-                    einzusetzen. Ein für dieses Konto geltender Vertrag zur Auftragsverarbeitung (AVV/DPA)
-                    ist von mir bislang nicht geprüft und nachgewiesen worden.
-                    Weitere Anbieterinformationen finden Sie in den
-                    <a href="https://formspree.io/security/" class="text-amber-400" style="text-decoration: underline;">Sicherheitsinformationen von Formspree</a>
-                    und in der
-                    <a href="https://formspree.io/legal/privacy-policy/" class="text-amber-400" style="text-decoration: underline;">Datenschutzerklärung von Formspree</a>.
+                    <strong>Spam-Schutz mit Cloudflare Turnstile:</strong>
+                    Das Kontaktformular auf dieser Website ist durch Cloudflare Turnstile
+                    (Cloudflare, Inc., USA, siehe Abschnitt 3) geschützt. Beim Laden des Formulars wird dazu ein Skript von Cloudflare nachgeladen.
+                    Es prüft im Hintergrund anhand technischer Merkmale Ihres Browsers (z. B. IP-Adresse, Browserdaten, Verhaltensmerkmale),
+                    ob die Eingabe von einem Menschen stammt, und erzeugt dafür ein Prüfzeichen. Dieses Prüfzeichen wird mit dem Formular
+                    an meinen Server gesendet und dort bei Cloudflare bestätigt. Turnstile setzt nach Angaben von Cloudflare keine Cookies zu Werbezwecken.
+                    Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; mein berechtigtes Interesse liegt in der Abwehr von Spam und missbräuchlichen Zugriffen
+                    sowie in der Sicherheit meines Servers und meines E-Mail-Kontos.
+                </p>
+                <p>
+                    <strong>E-Mail-Zustellung:</strong>
+                    Die Anfrage wird mir per E-Mail über meinen E-Mail-Anbieter (Apple iCloud Mail, Apple Distribution International Ltd., Irland) zugestellt.
                 </p>
                 <p>
                     Anfragen zu meinen Leistungen verarbeite ich zur Durchführung vorvertraglicher Maßnahmen
@@ -106,7 +111,7 @@
                     für erforderliche Folgefragen oder zur Erfüllung gesetzlicher Aufbewahrungspflichten notwendig ist.
                 </p>
                 <p>
-                    Die Nutzung des Formulars ist freiwillig. Wenn Sie Ihre Anfrage nicht an Formspree übermitteln
+                    Die Nutzung des Formulars ist freiwillig. Wenn Sie Ihre Anfrage nicht über das Formular senden
                     möchten, kontaktieren Sie mich bitte direkt per E-Mail oder Telefon. Bei Fragen zur Speicherung
                     oder einem Löschwunsch können Sie sich unter den oben genannten Kontaktdaten an mich wenden.
                 </p>
