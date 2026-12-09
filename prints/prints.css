@@ -1,0 +1,178 @@
+/* Print-Shop /prints/ – eigene Styles.
+   Ergänzt /assets/tailwind.css um alles, was dort nicht enthalten ist
+   (tailwind.css wird nur aus den HTML-Dateien im Hauptordner erzeugt).
+   Farben = Tailwind zinc / amber-400 wie auf der Hauptseite. */
+
+body { font-family: system-ui, sans-serif; }
+body.menu-open { overflow: hidden; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
+
+.pr-wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
+.pr-narrow { max-width: 48rem; }
+.pr-section { padding: 5rem 0; }
+.pr-section--alt { background: #18181b; }
+.pr-intro { padding: 12rem 0 4rem; text-align: center; }
+
+.pr-kicker { text-transform: uppercase; letter-spacing: .1em; font-size: .875rem; color: #fbbf24; margin-bottom: 1rem; }
+.pr-h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); letter-spacing: -.05em; line-height: 1; margin-bottom: 1.5rem; }
+.pr-h2 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.05em; line-height: 1.1; margin-bottom: 1rem; }
+.pr-lead { font-size: 1.25rem; color: #d4d4d8; line-height: 1.625; max-width: 42rem; margin: 0 auto; }
+.pr-sub { color: #a1a1aa; line-height: 1.625; max-width: 42rem; margin-bottom: 3rem; }
+.pr-link { color: #fbbf24; text-decoration: underline; overflow-wrap: anywhere; }
+.pr-link:hover { color: #fff; }
+
+/* Vorschau-Balken */
+.pr-vorschau { background: #fbbf24; color: #09090b; text-align: center; font-size: .875rem; font-weight: 500; padding: .5rem 1rem; }
+.pr-vorschau[hidden] { display: none; }
+
+/* Platzhalter-Markierung für Texte, die noch geprüft/geliefert werden */
+.pr-platzhalter { border: 1px dashed #71717a; border-radius: .75rem; padding: 1rem 1.25rem; color: #a1a1aa; font-size: .95rem; line-height: 1.6; }
+.pr-platzhalter strong { color: #fbbf24; font-weight: 500; }
+
+/* Galerie */
+.pr-galerie { display: grid; gap: 1.25rem; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; }
+@media (min-width: 900px) { .pr-galerie { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; } }
+@media (max-width: 479px) { .pr-galerie { grid-template-columns: 1fr; } }
+.pr-motiv { display: block; width: 100%; background: none; border: 0; padding: 0; color: inherit; font: inherit; text-align: left; cursor: zoom-in; }
+.pr-motiv__titel { display: block; margin-top: .75rem; color: #d4d4d8; font-size: .95rem; }
+
+/* Lightbox */
+.pr-lightbox { border: 0; padding: 0; background: transparent; color: #f4f4f5; max-width: 100vw; max-height: 100vh; width: 100vw; height: 100vh; }
+.pr-lightbox::backdrop { background: rgba(0,0,0,.95); }
+.pr-lightbox__innen { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; width: 100%; height: 100%; padding: 4rem 1rem 1.5rem; }
+.pr-lightbox__titel { color: #d4d4d8; text-align: center; }
+.pr-lightbox__btn { position: absolute; background: rgba(24,24,27,.8); color: #fff; border: 1px solid #3f3f46; border-radius: 999px; width: 3rem; height: 3rem; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.pr-lightbox__btn:hover { border-color: #fbbf24; color: #fbbf24; }
+.pr-lightbox__zu { top: 1rem; right: 1rem; }
+.pr-lightbox__zurueck { left: 1rem; top: 50%; transform: translateY(-50%); }
+.pr-lightbox__weiter { right: 1rem; top: 50%; transform: translateY(-50%); }
+
+/* Formate / Kaufkarten */
+.pr-formate { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); grid-template-areas: "wahl" "vorschau" "karte"; }
+.pr-formate > .pr-wahl { grid-area: wahl; }
+.pr-formate__vorschau { grid-area: vorschau; }
+.pr-formate__karte { grid-area: karte; }
+@media (min-width: 900px) {
+  .pr-formate { grid-template-columns: minmax(0, 34rem) minmax(0, 1fr); grid-template-areas: "wahl vorschau" "karte vorschau"; grid-template-rows: auto 1fr; column-gap: 3rem; align-items: start; }
+  .pr-formate__vorschau { position: sticky; top: 7rem; }
+}
+.pr-karte { display: flex; flex-direction: column; background: #09090b; border: 1px solid #27272a; border-radius: 1.5rem; padding: 2rem; }
+.pr-karte__name { font-size: 1.5rem; letter-spacing: -.025em; margin-bottom: .25rem; }
+.pr-karte__masse { color: #a1a1aa; margin-bottom: 1rem; }
+.pr-karte__text { color: #a1a1aa; line-height: 1.6; margin-bottom: 1.5rem; }
+.pr-karte__preis { font-size: 2.25rem; letter-spacing: -.05em; line-height: 1; margin-bottom: .5rem; }
+.pr-karte__preis--offen { color: #a1a1aa; font-size: 1.5rem; }
+.pr-karte__preisinfo { color: #71717a; font-size: .8rem; line-height: 1.5; margin-bottom: 1.75rem; }
+.pr-karte__kauf { display: flex; flex-direction: column; gap: .75rem; margin-top: auto; }
+.pr-karte__ueberweisung { text-align: center; margin-top: .5rem; font-size: .95rem; }
+
+.pr-btn { display: block; width: 100%; text-align: center; border-radius: 999px; padding: 1rem 1.25rem; font-weight: 500; font-size: 1rem; line-height: 1.3; border: 1px solid transparent; cursor: pointer; text-decoration: none; transition: background-color .15s, color .15s, border-color .15s; font-family: inherit; }
+.pr-btn--hell { background: #fff; color: #09090b; }
+.pr-btn--hell:hover { background: #fbbf24; }
+.pr-btn--rand { background: transparent; color: #f4f4f5; border-color: #52525b; }
+.pr-btn--rand:hover { border-color: #fbbf24; color: #fbbf24; }
+.pr-btn:focus-visible, .pr-link:focus-visible, .pr-faq summary:focus-visible { outline: 2px solid #fbbf24; outline-offset: 3px; }
+.pr-btn[disabled], .pr-btn[aria-disabled="true"] { background: #27272a; color: #a1a1aa; border-color: #27272a; cursor: not-allowed; }
+.pr-btn small { display: block; font-size: .75rem; font-weight: 400; margin-top: .15rem; }
+
+
+/* FAQ */
+.pr-faq details { border-bottom: 1px solid #27272a; }
+.pr-faq summary { cursor: pointer; padding: 1.25rem 2rem 1.25rem 0; font-size: 1.125rem; list-style: none; position: relative; }
+.pr-faq summary::-webkit-details-marker { display: none; }
+.pr-faq summary::after { content: "+"; position: absolute; right: .25rem; top: 1.1rem; color: #fbbf24; font-size: 1.5rem; line-height: 1; }
+.pr-faq details[open] summary::after { content: "–"; }
+.pr-faq details > div { color: #a1a1aa; line-height: 1.625; padding: 0 0 1.5rem; }
+.pr-faq details > div p + p { margin-top: .75rem; }
+
+/* Formular (Vorkasse) */
+.pr-form { display: grid; gap: 1.25rem; }
+.pr-form__reihe { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .pr-form__reihe { grid-template-columns: 1fr 2fr; } }
+.pr-feld label { display: block; font-size: .875rem; color: #d4d4d8; margin-bottom: .4rem; }
+.pr-feld input, .pr-feld select, .pr-feld textarea { width: 100%; background: #18181b; color: #f4f4f5; border: 1px solid #3f3f46; border-radius: 1rem; padding: 1rem 1.25rem; font: inherit; }
+.pr-feld select { appearance: none; -webkit-appearance: none; background-image: linear-gradient(45deg, transparent 50%, #a1a1aa 50%), linear-gradient(135deg, #a1a1aa 50%, transparent 50%); background-position: calc(100% - 1.5rem) 55%, calc(100% - 1.15rem) 55%; background-size: .35rem .35rem; background-repeat: no-repeat; padding-right: 3rem; }
+.pr-feld input:focus, .pr-feld select:focus, .pr-feld textarea:focus { outline: none; border-color: #fbbf24; }
+.pr-check { display: flex; gap: .75rem; align-items: flex-start; color: #a1a1aa; font-size: .9rem; line-height: 1.6; }
+.pr-check input { margin-top: .3rem; width: 1.1rem; height: 1.1rem; flex: none; accent-color: #fbbf24; }
+.pr-uebersicht { background: #18181b; border: 1px solid #27272a; border-radius: 1rem; padding: 1.25rem 1.5rem; }
+.pr-uebersicht h2 { font-size: 1.125rem; margin-bottom: .75rem; }
+.pr-uebersicht dl { display: grid; grid-template-columns: auto 1fr; gap: .35rem 1.25rem; color: #d4d4d8; }
+.pr-uebersicht dt { color: #a1a1aa; }
+.pr-meldung { border-radius: 1rem; padding: 1.25rem 1.5rem; line-height: 1.6; }
+.pr-meldung--fehler { border: 1px solid #fbbf24; color: #fbbf24; }
+.pr-meldung--erfolg { background: #18181b; border: 1px solid #27272a; text-align: center; padding: 3rem 1.5rem; }
+.pr-meldung--erfolg h2 { font-size: 2rem; letter-spacing: -.025em; margin-bottom: 1rem; }
+.pr-meldung--erfolg p { color: #d4d4d8; }
+[hidden] { display: none !important; }
+
+/* Pflichtinfos je Format, Rechts-Hinweis unter den Kauf-Buttons */
+.pr-karte__info { display: grid; grid-template-columns: auto 1fr; gap: .35rem 1rem; font-size: .9rem; color: #d4d4d8; margin: 0 0 1.75rem; padding-top: 1.25rem; border-top: 1px solid #27272a; }
+.pr-karte__info dt { color: #a1a1aa; }
+.pr-karte__info dd { margin: 0; }
+.pr-karte__offen { color: #fbbf24; }
+.pr-karte__recht { color: #a1a1aa; font-size: .8rem; line-height: 1.5; text-align: center; margin-top: 1rem; }
+
+/* Footer-Link "Vertrag widerrufen": nicht mehr genutzt (Link ist jetzt dezent grau wie die anderen Footer-Links) */
+.pr-widerruf-link { color: #fbbf24; font-weight: 500; text-decoration: underline; margin: 0 .75rem; }
+.pr-widerruf-link:hover { color: #fff; }
+.pr-fn { display: block; }
+
+/* Motivwahl und Formate je Motiv */
+.pr-gewaehlt { color: #fbbf24; margin: -1.5rem 0 2.5rem; max-width: 42rem; line-height: 1.5; }
+.pr-motiv__waehlen { display: block; margin-top: .6rem; background: transparent; color: #f4f4f5; border: 1px solid #52525b; border-radius: 999px; padding: .55rem 1rem; font: inherit; font-size: .9rem; cursor: pointer; transition: border-color .15s, color .15s, background-color .15s; }
+.pr-motiv__waehlen:hover { border-color: #fbbf24; color: #fbbf24; }
+.pr-motiv__waehlen:focus-visible { outline: 2px solid #fbbf24; outline-offset: 3px; }
+.pr-motiv__waehlen--an { background: #fbbf24; border-color: #fbbf24; color: #09090b; }
+.pr-motiv__waehlen--an:hover { color: #09090b; }
+.pr-lightbox__waehlen { position: absolute; bottom: 1.25rem; left: 50%; transform: translateX(-50%); background: #fff; color: #09090b; border: 0; border-radius: 999px; padding: .85rem 1.75rem; font: inherit; font-weight: 500; cursor: pointer; }
+.pr-lightbox__waehlen:hover { background: #fbbf24; }
+
+/* Warum Fine-Art: Qualitätsfaktoren */
+.pr-faktoren { display: grid; gap: 1.25rem; grid-template-columns: 1fr; list-style: none; margin: 0; padding: 0; }
+@media (min-width: 700px) { .pr-faktoren { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .pr-faktoren { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pr-faktor { background: #18181b; border: 1px solid #27272a; border-radius: 1.25rem; padding: 1.5rem; }
+.pr-faktor__nr { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 999px; border: 1px solid #fbbf24; color: #fbbf24; font-size: .9rem; margin-bottom: .9rem; }
+.pr-faktor h3 { font-size: 1.25rem; letter-spacing: -.025em; margin-bottom: .5rem; }
+.pr-faktor__frage { color: #d4d4d8; line-height: 1.55; margin-bottom: .9rem; }
+.pr-faktor__hier { color: #a1a1aa; font-size: .9rem; line-height: 1.55; padding-top: .9rem; border-top: 1px solid #27272a; }
+.pr-faktor__hier strong { color: #fbbf24; font-weight: 500; }
+
+/* Beispielansicht Wohnraum (volle Breite zwischen Intro und "Warum Fine-Art?") */
+.pr-raum { margin: 0 0 0; }
+.pr-raum img { display: block; width: 100%; height: auto; max-height: 80vh; object-fit: cover; }
+.pr-raum__text { text-align: center; color: #a1a1aa; font-size: .875rem; padding: .75rem 1.5rem 2rem; }
+
+
+.pr-wahl { margin: 0; }
+.pr-wahl label { font-size: 1rem; }
+
+/* Vorschaubilder im Originalformat, ohne Rahmen */
+.pr-motiv__feld { display: flex; align-items: center; justify-content: center; aspect-ratio: 1 / 1; }
+.pr-motiv__feld img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; transition: opacity .25s; -webkit-user-drag: none; user-select: none; }
+.pr-motiv:hover .pr-motiv__feld img, .pr-motiv:focus-visible .pr-motiv__feld img { opacity: .85; }
+.pr-motiv:focus-visible { outline: none; }
+.pr-lightbox img { max-width: 94vw; max-height: calc(100vh - 12rem); object-fit: contain; }
+.pr-lightbox__innen { padding-bottom: 5.75rem; }
+.pr-feld .pr-check { display: flex; align-items: center; gap: .75rem; margin-top: .9rem; font-size: 1rem; color: #d4d4d8; cursor: pointer; }
+.pr-feld .pr-check input { width: 1.2rem; height: 1.2rem; margin: 0; padding: 0; flex: none; accent-color: #fbbf24; }
+
+/* Galerie nach Gruppen; Panoramen in voller Breite */
+.pr-galerie-gruppe + .pr-galerie-gruppe { margin-top: 4rem; }
+.pr-galerie-gruppe__titel { font-size: 1.25rem; font-weight: 400; letter-spacing: .1em; text-transform: uppercase; color: #a1a1aa; margin: 0 0 1.5rem; }
+.pr-galerie--voll { grid-template-columns: 1fr; gap: 2.5rem; }
+@media (min-width: 900px) { .pr-galerie--voll { grid-template-columns: 1fr; } }
+.pr-galerie--voll .pr-motiv__feld { aspect-ratio: auto; display: block; }
+.pr-galerie--voll .pr-motiv__feld img { width: 100%; height: auto; max-height: none; }
+
+/* Vorschau des gewählten Motivs im Format, mit oder ohne weißen Rand */
+.pr-vorschau-fig { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.pr-vorschau-fig__text { color: #a1a1aa; font-size: .85rem; text-align: center; }
+.pr-blatt { --r: 1.5; --rand: .1; --b: min(100%, calc(32rem * var(--r))); display: block; box-sizing: border-box; background: #fff; width: var(--b); padding: calc(var(--rand) * var(--b)); aspect-ratio: var(--r); box-shadow: 0 18px 36px rgba(0,0,0,.55); }
+.pr-blatt img { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; user-select: none; }   /* Rand fest: Motiv füllt das Bildfeld bis zu den Innenkanten, der Rest wird beschnitten */
+.pr-blatt--ohne { background: transparent; padding: 0; }
+.pr-blatt:not(.pr-blatt--bereit) { opacity: 0; }
+
+/* Vorschau unter dem Bestell-Button der Vorkasse-Seite */
+.pr-vorkasse-vorschau { margin-top: 2rem; }
