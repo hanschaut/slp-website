@@ -1,0 +1,15 @@
+# Cache-Regeln für Cloudflare Pages
+# Bilder ändern sich selten: 30 Tage im Browser zwischenspeichern.
+# Wird ein Bild unter GLEICHEM Dateinamen ersetzt, sehen Wiederkehrer es bis zu 30 Tage alt -> neues Bild besser unter neuem Namen speichern.
+/public/bilder/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/public/*.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/public/*.svg
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+# CSS ohne Versionsnummer im Namen: nur 1 Tag, im Hintergrund aktualisieren.
+/assets/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

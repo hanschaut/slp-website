@@ -3,19 +3,17 @@
   <url>
     <loc>https://schwarzlichtphotography.com/</loc>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/ueber-mich/hannes.jpg</image:loc></image:image>
-    <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/philosophie/1.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/philosophie/2.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/philosophie/3.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/philosophie/4.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/philosophie/5.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/philosophie/6.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/philosophie/7.jpg</image:loc></image:image>
-    <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/philosophie/8.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/philosophie/9.jpg</image:loc></image:image>
-    <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/philosophie/10.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://schwarzlichtphotography.com/portfolio.html</loc>
+    <loc>https://schwarzlichtphotography.com/portfolio</loc>
+    <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/hochzeit-kuss-steintreppe.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/hochzeit-1-Web-Export%20%28WebP%29-3.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/hochzeit-1-Web-Export%20%28WebP%29-7.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/hochzeit-2.jpg</image:loc></image:image>
@@ -26,7 +24,6 @@
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/hochzeit-1-Web-Export%20%28WebP%29-2.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/hochzeit-1.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/2.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/3.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/4.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/6.jpg</image:loc></image:image>
@@ -49,7 +46,6 @@
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wed-4.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wed-5.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wed-6.jpg</image:loc></image:image>
-    <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wed-7.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wed-8.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wedd-1.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wedd-2.jpg</image:loc></image:image>
@@ -58,7 +54,6 @@
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wedd-5.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wedd-6.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wedd-7.jpg</image:loc></image:image>
-    <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wedd-8.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wedd-9.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/hochzeit/wedd-10.jpg</image:loc></image:image>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/business/7.jpg</image:loc></image:image>
@@ -102,7 +97,7 @@
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/event/even-12.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://schwarzlichtphotography.com/kontakt.html</loc>
+    <loc>https://schwarzlichtphotography.com/kontakt</loc>
     <image:image><image:loc>https://schwarzlichtphotography.com/public/bilder/ueber-mich/hannes.jpg</image:loc></image:image>
   </url>
 </urlset>
