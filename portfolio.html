@@ -200,7 +200,9 @@
             <div class="mb-12">
                 <img loading="lazy" decoding="async" src="public/bilder/hochzeit/hochzeit-1-Web-Export (WebP)-3.jpg" 
                      alt="Extreme Nahaufnahme der blauen Augen einer Braut mit langen Wimpern"
-                     class="w-full aspect-video object-cover rounded-3xl shadow-2xl">
+                     class="w-full aspect-video object-cover rounded-3xl shadow-2xl hover:scale-[1.02] transition-transform duration-500 cursor-pointer"
+                     onclick="openLightbox(this)" tabindex="0" role="button" aria-label="Foto öffnen: Nahaufnahme der Augen einer Braut"
+                     onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(this); }">
             </div>
 
             <!-- Hochzeits-Galerie -->
@@ -455,7 +457,9 @@
             <div class="mb-12">
                 <img loading="lazy" decoding="async" src="public/bilder/business/7.jpg" 
                      alt="Profil-Porträt einer dreiköpfigen Familie nebeneinander in warmem Seitenlicht"
-                     class="w-full aspect-video object-cover rounded-3xl shadow-2xl">
+                     class="w-full aspect-video object-cover rounded-3xl shadow-2xl hover:scale-[1.02] transition-transform duration-500 cursor-pointer"
+                     onclick="openLightbox(this)" tabindex="0" role="button" aria-label="Foto öffnen: Profil-Porträt einer dreiköpfigen Familie"
+                     onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(this); }">
             </div>
 
             <!-- Business-Galerie -->
@@ -503,7 +507,9 @@
             <div class="mb-12">
                 <img loading="lazy" decoding="async" src="public/bilder/event/13.jpg" 
                      alt="Mountainbiker fährt mit erhobenen Armen unter Hervis-Sports-Zielbogen ins Ziel"
-                     class="w-full aspect-video object-cover rounded-3xl shadow-2xl">
+                     class="w-full aspect-video object-cover rounded-3xl shadow-2xl hover:scale-[1.02] transition-transform duration-500 cursor-pointer"
+                     onclick="openLightbox(this)" tabindex="0" role="button" aria-label="Foto öffnen: Mountainbiker fährt ins Ziel"
+                     onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox(this); }">
             </div>
 
          <!-- Events-Galerie -->
@@ -882,8 +888,9 @@ let currentImages = [];
     function openLightbox(img) {
         lightboxTrigger = img;
         // Alle Bilder der aktuellen Galerie sammeln
-        const gallery = img.closest('.grid') || document.getElementById('gallery');
-        currentImages = Array.from(gallery.querySelectorAll('img'));
+        // Titelbild und Galerie eines Bereichs gemeinsam durchblättern
+        const gallery = img.closest('.portfolio-panel') || img.closest('.grid') || document.getElementById('gallery');
+        currentImages = Array.from(gallery.querySelectorAll('img[onclick]'));
         currentIndex = currentImages.indexOf(img);
 
         const lightboxImage = document.getElementById('lightbox-image');
